@@ -1,0 +1,81 @@
+/* Color Palette: #BBDCE5, #ECEEDF, #D9C4B0, #CFAB8D */
+
+body {
+    font-family: 'Arial', sans-serif;
+    background-color: #ECEEDF;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.container {
+    background-color: #BBDCE5;
+    padding: 30px;
+    border-radius: 15px;
+    width: 400px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+}
+
+h1 {
+    text-align: center;
+    color: #CFAB8D;
+}
+
+.input-container {
+    display: flex;
+    margin-bottom: 20px;
+}
+
+#task-input {
+    flex: 1;
+    padding: 10px;
+    border: none;
+    border-radius: 8px 0 0 8px;
+    outline: none;
+}
+
+#add-btn {
+    padding: 10px 20px;
+    border: none;
+    background-color: #D9C4B0;
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+    border-radius: 0 8px 8px 0;
+    transition: 0.3s;
+}
+
+#add-btn:hover {
+    background-color: #CFAB8D;
+}
+
+#task-list {
+    list-style-type: none;
+    padding: 0;
+}
+
+.task-item {
+    background-color: #ECEEDF;
+    margin-bottom: 10px;
+    padding: 10px;
+    border-radius: 8px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.task-item button {
+    border: none;
+    background-color: #D9C4B0;
+    color: white;
+    padding: 5px 10px;
+    cursor: pointer;
+    border-radius: 5px;
+    margin-left: 5px;
+    transition: 0.3s;
+}
+
+.task-item button:hover {
+    background-color: #CFAB8D;
+}
